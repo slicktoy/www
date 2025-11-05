@@ -1,0 +1,211 @@
+{
+  "brand": "MOOLIGIRL",
+  "selector_performance": {},
+  "failed_selectors": {},
+  "last_updated": "2025-11-03T10:35:19.258663",
+  "product_selectors": {
+    "title": {
+      "primary": "span#productTitle",
+      "fallbacks": [
+        "h1.a-size-large",
+        "h1 span",
+        "div[data-feature-name='title'] h1",
+        "h1.a-size-base-plus",
+        ".product-title"
+      ],
+      "selector_type": "css",
+      "required": true
+    },
+    "price": {
+      "primary": "span.a-price-whole",
+      "fallbacks": [
+        "span.a-price.a-text-price.a-size-medium.apexPriceToPay",
+        "span.a-price-range",
+        "span.a-price",
+        "span.a-color-price",
+        ".a-price .a-offscreen",
+        "span[data-a-color='price']",
+        ".price"
+      ],
+      "selector_type": "css",
+      "required": true
+    },
+    "price_alt": {
+      "primary": ".a-price .a-offscreen",
+      "fallbacks": [
+        "span.a-price-symbol + span.a-price-whole",
+        ".a-price-whole + .a-price-fraction",
+        "span[aria-label*='price']"
+      ],
+      "selector_type": "css",
+      "required": false
+    },
+    "images": {
+      "primary": "div#altImages img",
+      "fallbacks": [
+        "#imageBlock img",
+        ".imageBlockContainer img",
+        "div[data-feature-name='imageBlock'] img",
+        ".product-image img",
+        "img[data-old-hires]"
+      ],
+      "selector_type": "css",
+      "required": true
+    },
+    "main_image": {
+      "primary": "img#landingImage",
+      "fallbacks": [
+        "img[data-old-hires]",
+        "#imageBlock img:first-child",
+        ".imageBlockContainer img:first-child",
+        "img.a-dynamic-image"
+      ],
+      "selector_type": "css",
+      "required": true
+    },
+    "features": {
+      "primary": "div#feature-bullets span.a-list-item",
+      "fallbacks": [
+        "#featurebullets_feature_div span.a-list-item",
+        "div[data-feature-name='featurebullets'] span.a-list-item",
+        ".product-features li",
+        "#productDescription_feature_div p"
+      ],
+      "selector_type": "css",
+      "required": true
+    },
+    "rating": {
+      "primary": "span.a-icon-alt",
+      "fallbacks": [
+        "a[data-hook='average-star-rating'] span.a-icon-alt",
+        "span[data-hook='rating-out-of-text']",
+        ".a-star-rating .a-icon-alt",
+        "span.cr-original-review-star-rating"
+      ],
+      "selector_type": "css",
+      "required": true
+    },
+    "review_count": {
+      "primary": "span#acrCustomerReviewText",
+      "fallbacks": [
+        "a[data-hook='see-all-reviews-link'] span",
+        "span[data-hook='total-review-count']",
+        "a.a-link-normal[href*='reviews'] span",
+        ".review-count"
+      ],
+      "selector_type": "css",
+      "required": true
+    },
+    "category_breadcrumb": {
+      "primary": "div#wayfinding-breadcrumbs_feature_div a.a-link-normal",
+      "fallbacks": [
+        "#SalesRankContextualContainer a",
+        "ul.a-unordered-list.a-horizontal a",
+        ".nav-breadcrumb a",
+        "#nav-subnav a"
+      ],
+      "selector_type": "css",
+      "required": true
+    },
+    "variations_container": {
+      "primary": "div#twister-plus-feature",
+      "fallbacks": [
+        "div#twister",
+        "div[data-feature-name='twister']",
+        ".variations-container",
+        "#variation_color_name",
+        "#variation_size_name"
+      ],
+      "selector_type": "css",
+      "required": true
+    },
+    "variation_size": {
+      "primary": "li.swatchAvailable, li.swatchSelect",
+      "fallbacks": [
+        "button[data-dp-url*='size']",
+        "span.selection",
+        ".size-option"
+      ],
+      "selector_type": "css",
+      "required": false
+    },
+    "variation_color": {
+      "primary": "img.imgSwatch",
+      "fallbacks": [
+        "button[data-dp-url*='color'] img",
+        ".color-option img",
+        "span[data-action='main-image-click'] img"
+      ],
+      "selector_type": "css",
+      "required": false
+    },
+    "availability": {
+      "primary": "div#availability span",
+      "fallbacks": [
+        "div[data-feature-name='availability'] span",
+        "#availability_feature_div span",
+        ".availability-text"
+      ],
+      "selector_type": "css",
+      "required": false
+    },
+    "description": {
+      "primary": "div#productDescription_feature_div p",
+      "fallbacks": [
+        "div[data-feature-name='productDescription'] p",
+        "#aplus_feature_div",
+        ".product-description",
+        "#bookDescription_feature_div"
+      ],
+      "selector_type": "css",
+      "required": false
+    },
+    "brand": {
+      "primary": "a#bylineInfo",
+      "fallbacks": [
+        "span.author a",
+        "div#bylineInfo_feature_div a",
+        ".brand-link",
+        "tr.po-brand td.a-span9"
+      ],
+      "selector_type": "css",
+      "required": false
+    },
+    "model": {
+      "primary": "tr.po-model_name td.a-span9",
+      "fallbacks": [
+        "span[data-hook='model-number']",
+        "td.bucket .a-text-bold:contains('Model')",
+        ".model-number"
+      ],
+      "selector_type": "css",
+      "required": false
+    }
+  },
+  "page_selectors": {
+    "product_links": {
+      "primary": "a[href*=\"/dp/\"]",
+      "fallbacks": [
+        "a[href*=\"/gp/product/\"]",
+        "a.a-link-normal[href*=\"/\"]",
+        "div[data-asin] a",
+        "div.s-result-item a.a-link-normal",
+        ".product-link",
+        "a[data-asin]"
+      ],
+      "selector_type": "css",
+      "required": true
+    },
+    "store_nav_links": {
+      "primary": "a[href*=\"/stores/page/\"]",
+      "fallbacks": [
+        "a[href*=\"/stores/\"]",
+        "nav a[href*=\"node\"]",
+        ".store-navigation a",
+        "a[href*=\"ref=sr_pg_\"]"
+      ],
+      "selector_type": "css",
+      "required": true
+    }
+  }
+}

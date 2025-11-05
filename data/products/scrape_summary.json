@@ -1,0 +1,40 @@
+{
+  "results": [
+    {
+      "brand": "LOVENSE",
+      "theme": {},
+      "products": [],
+      "product_count": 0,
+      "scraped_at": "2025-11-03T10:34:12.495630",
+      "error": "No products found after selector updates"
+    },
+    {
+      "brand": "MOOLIGIRL",
+      "theme": {},
+      "products": [],
+      "product_count": 0,
+      "scraped_at": "2025-11-03T10:35:19.258647",
+      "error": "No products found after selector updates"
+    }
+  ],
+  "statistics": {
+    "total_stores_processed": 2,
+    "successful_stores": 0,
+    "failed_stores": 2,
+    "total_products_scraped": 0,
+    "success_rate": 0.0,
+    "average_products_per_store": 0.0
+  },
+  "scraper_info": {
+    "version": "2.0.0",
+    "features": [
+      "Nested page crawling",
+      "Automatic selector updates",
+      "Comprehensive metadata extraction",
+      "Selector performance tracking",
+      "Enhanced error handling"
+    ]
+  },
+  "completed_at": "2025-11-03T10:35:19.310150",
+  "execution_time": null
+}
